@@ -1,0 +1,6 @@
+{
+  "name": "Hudhud Music Player",
+  "description": "Apple Music inspired native Android audio player with local and cloud streaming, Media3 ExoPlayer background playback, dynamic blurred artwork backgrounds, lyrics sheet, and library playlists.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
